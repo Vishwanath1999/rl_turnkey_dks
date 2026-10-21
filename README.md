@@ -4,6 +4,50 @@ Experimental data, analysis scripts, figures, and manuscripts for reinforcement-
 control of soliton ("comb") generation and locking in micro-ring resonators, implemented with an
 FPGA-based hunt-to-hold control loop.
 
+## The main algorithm: `code/rl_pid_stab_test_indefinite.cpp`
+
+This repository exists to test and document the algorithm in
+[`code/rl_pid_stab_test_indefinite.cpp`](code/rl_pid_stab_test_indefinite.cpp). It runs on a
+Red Pitaya (`rp.h` API) and loops indefinitely, alternating between a reinforcement-learning
+**hunt** phase that finds a soliton comb and a **hold** phase that keeps it locked. The other
+C++ files are earlier variants or baselines (see below).
+
+**How it works**
+
+1. **Calibration scan.** OUT1 is swept from +1 V to -1 V while IN1 (comb power) and IN2
+   (transmission) are recorded. This gives the normalized ranges for both signals, the voltage
+   of maximum comb power, and the RL search window (`v_at_max_power - 0.4 V` to `+ 0.3 V`). The
+   scan is saved to `rl_data/calib_scan.csv` and logged to the metrics file with `Mode = -1`.
+2. **RL hunt (`Mode = 0`).** An actor-critic agent steps OUT1 in small increments
+   (at most 5 mV per 2.5 ms step) to find the comb.
+   - State (5 values): normalized IN2, change in IN2, soft IN1, last action, and lock mode.
+   - Features: 16 random Fourier features of the state.
+   - Policy and value: linear in those features. The policy is Gaussian with a decaying
+     exploration sigma, and the critic is a value function.
+   - Learning: GAE(λ) advantages over 64-step rollouts, with γ = 0.99 and λ = 0.95.
+   - Reward: `tanh`-shaped comb power, plus transmission guidance and a bias toward stepping
+     voltage down.
+3. **Comb detected.** When soft IN1 passes the power threshold (`POWER_WINDOW = 0.90`), the
+   controller switches to hold mode and records the current IN1 as the setpoint.
+4. **Hold (`Mode = 1`).** With `pid_use = true`, a PID loop on IN1 adjusts OUT1 with a
+   clamped step size. With `pid_use = false`, the voltage is frozen. This second setting is the
+   no-PID baseline for measuring how much the comb fluctuates on its own.
+5. **Collapse and restart.** If IN1 falls below -0.5 (normalized), the comb is considered lost,
+   the episode ends, and the hunt restarts. After more than 2 consecutive failed or sub-second
+   episodes, the calibration scan is re-run. The hunt also restarts after
+   `MAX_EPISODE_STEPS` (5000) steps without a lock.
+
+**Output.** Every step is logged to `rl_data/rl_episode_metrics_pid_test.csv` with columns
+`Time_Sec, Episode, Step, Soft_Reward, Norm_IN2, Soft_IN1, OUT1_Voltage, Mode`.
+The first line is a `# METADATA` comment saying whether PID was on. Ctrl+C closes the file and
+turns OUT1 off cleanly. These logs are the source of the `rl_episode_metrics_*stab_test*` and
+`*pid_test*` CSVs in `csv/`, which feed the hold-time, PSD, Allan deviation and failure-mode
+figures.
+
+**Related code:** `rl_pid.cpp` and `relu_pid.cpp` are other RL + PID variants, and
+`linear_optim_success.cpp`, `binary_search_scan.cpp` and `lock_bandwith.cpp` are
+scan-based baselines and lock-bandwidth measurements.
+
 ## Contents
 
 - **Manuscripts / writeups**: conference and journal drafts (`Reinforcement_learning_enabled_turnkey_soliton_generation_in_microresonators.pdf`,
