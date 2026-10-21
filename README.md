@@ -55,11 +55,11 @@ this code, data or figures must cite this repository (see [`LICENSE`](LICENSE)).
 "Cite this repository" button uses [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
-@misc{sankar2026rlsoliton,
+@misc{sankar2026rlturnkeydks,
   author = {Sankar, Viswanathan},
   title  = {RL-Enabled Soliton Generation in Micro-Ring Resonators: Experimental Data and Control Code},
   year   = {2026},
-  url    = {https://github.com/Vishwanath1999/phd_experimental_work}
+  url    = {https://github.com/Vishwanath1999/rl_turnkey_dks}
 }
 ```
 

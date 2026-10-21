@@ -15,7 +15,7 @@ the Materials are furnished to do so, subject to the following conditions:
 2. Citation requirement: any publication, presentation, thesis, preprint,
    software, or other work that uses, adapts, or is derived from the Materials
    (including the algorithm implemented in code/rl_pid_stab_test_indefinite.cpp)
-   must cite this repository, https://github.com/Vishwanath1999/phd_experimental_work,
+   must cite this repository, https://github.com/Vishwanath1999/rl_turnkey_dks,
    as described in CITATION.cff, and must cite any associated publication
    listed there once it is available.
 

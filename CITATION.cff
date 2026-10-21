@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Sankar
     given-names: Viswanathan
-repository-code: "https://github.com/Vishwanath1999/phd_experimental_work"
+repository-code: "https://github.com/Vishwanath1999/rl_turnkey_dks"
 license: MIT
 date-released: "2026-10-21"
 keywords:
