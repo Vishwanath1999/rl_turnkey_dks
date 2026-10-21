@@ -1,0 +1,9 @@
+.DS_Store
+
+# Excluded: unrelated/personal file
+DSV Shipping.docx
+
+# Excluded: video files
+*.mov
+*.mp4
+videos/
