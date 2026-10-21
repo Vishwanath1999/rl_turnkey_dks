@@ -25,6 +25,17 @@ FPGA-based hunt-to-hold control loop.
   rates and transition times, Pareto speed-vs-reliability tradeoffs, PSD/spectrum comparisons,
   failure-mode timelines, and RL control-loop/architecture diagrams.
 
+## Layout
+
+Files are grouped by type; the `17 Aug` session data is kept as a subfolder inside each type folder.
+
+- `csv/`, `pdf/`, `svg/`, `png/`, `mat/`, `npz/`: data and figures by format
+- `code/`: C++ control code, Python scripts, Jupyter notebooks
+- `latex/`: `math_model.tex` and its build artifacts
+
+Note: scripts and notebooks in `code/` use relative paths from the old flat layout and
+need their paths updated before re-running.
+
 ## Notes
 
 - Large video recordings (`.mov`/`.mp4`) and an unrelated personal document are excluded via
