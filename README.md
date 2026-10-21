@@ -48,6 +48,21 @@ figures.
 `linear_optim_success.cpp`, `binary_search_scan.cpp` and `lock_bandwith.cpp` are
 scan-based baselines and lock-bandwidth measurements.
 
+## License and citation
+
+Released under the MIT License **with a citation requirement**: any work that uses or adapts
+this code, data or figures must cite this repository (see [`LICENSE`](LICENSE)). GitHub's
+"Cite this repository" button uses [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@misc{sankar2026rlsoliton,
+  author = {Sankar, Viswanathan},
+  title  = {RL-Enabled Soliton Generation in Micro-Ring Resonators: Experimental Data and Control Code},
+  year   = {2026},
+  url    = {https://github.com/Vishwanath1999/phd_experimental_work}
+}
+```
+
 ## Contents
 
 - **Manuscripts / writeups**: conference and journal drafts (`Reinforcement_learning_enabled_turnkey_soliton_generation_in_microresonators.pdf`,
