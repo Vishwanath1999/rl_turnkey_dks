@@ -1,4 +1,4 @@
-# PhD Experimental Work: RL-Enabled Soliton Generation in Micro-Ring Resonators
+# RL-Enabled Soliton Generation in Micro-Ring Resonators
 
 Experimental data, analysis scripts, figures, and manuscripts for reinforcement-learning-based
 control of soliton ("comb") generation and locking in micro-ring resonators, implemented with an
