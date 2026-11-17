@@ -94,6 +94,9 @@ this code, data or figures must cite this repository (see [`LICENSE`](LICENSE)).
 
 ## Data and figures
 
+**Data availability:** the experimental data underlying this work is available from the
+author upon reasonable request.
+
 Data (CSV, MAT, NPZ) and figures (PDF, PNG, SVG) are excluded via `.gitignore` to keep the
 repository code-only. Earlier commits still contain some of these files in history. Typical
 workflow: run the C++ code on the Red Pitaya to produce episode-metric / scan CSVs, then use the
