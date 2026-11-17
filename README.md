@@ -4,9 +4,39 @@ Experimental data, analysis scripts, figures, and manuscripts for reinforcement-
 control of soliton ("comb") generation and locking in micro-ring resonators, implemented with an
 FPGA-based hunt-to-hold control loop.
 
+## Repository layout
+
+This repository contains **code only**. Experimental data and generated figures are not
+tracked (see [Data and figures](#data-and-figures)).
+
+```
+.
+├── code/
+│   ├── rl_pid_stab_test_indefinite.cpp   # main algorithm (hunt + hold, runs indefinitely)
+│   ├── rl_pid.cpp, relu_pid.cpp          # other RL + PID variants
+│   ├── linear_optim_success.cpp          # scan-based baseline
+│   ├── binary_search_scan.cpp            # scan-based baseline
+│   ├── lock_bandwith.cpp                 # lock-bandwidth measurement
+│   ├── aggregate_linear_scan_results.py  # analysis: linear-scan aggregation
+│   ├── analyze_comb_lock_success.py      # analysis: comb lock success statistics
+│   ├── fpga_rl_plot.ipynb, fpga_rl_plot2.ipynb   # episode-metric plotting notebooks
+│   └── tutorial3_solutions.ipynb
+├── latex/
+│   └── math_model.tex                    # mathematical model write-up
+├── CITATION.cff
+├── LICENSE
+└── README.md
+```
+
+| Group | Files | Purpose |
+|---|---|---|
+| Control code | `*.cpp` | FPGA (Red Pitaya) control loops and scan routines |
+| Analysis | `*.py`, `*.ipynb` | Process episode metrics and scans, generate figures |
+| Write-up | `latex/math_model.tex` | Model derivation |
+
 ## The main algorithm: `code/rl_pid_stab_test_indefinite.cpp`
 
-This repository exists to test and document the algorithm in
+This repository holds the code to test and document the algorithm in
 [`code/rl_pid_stab_test_indefinite.cpp`](code/rl_pid_stab_test_indefinite.cpp). It runs on a
 Red Pitaya (`rp.h` API) and loops indefinitely, alternating between a reinforcement-learning
 **hunt** phase that finds a soliton comb and a **hold** phase that keeps it locked. The other
@@ -40,9 +70,8 @@ C++ files are earlier variants or baselines (see below).
 **Output.** Every step is logged to `rl_data/rl_episode_metrics_pid_test.csv` with columns
 `Time_Sec, Episode, Step, Soft_Reward, Norm_IN2, Soft_IN1, OUT1_Voltage, Mode`.
 The first line is a `# METADATA` comment saying whether PID was on. Ctrl+C closes the file and
-turns OUT1 off cleanly. These logs are the source of the `rl_episode_metrics_*stab_test*` and
-`*pid_test*` CSVs in `csv/`, which feed the hold-time, PSD, Allan deviation and failure-mode
-figures.
+turns OUT1 off cleanly. These logs were the source of the hold-time, PSD, Allan deviation and failure-mode analyses
+(the log files themselves are not included in this repository).
 
 **Related code:** `rl_pid.cpp` and `relu_pid.cpp` are other RL + PID variants, and
 `linear_optim_success.cpp`, `binary_search_scan.cpp` and `lock_bandwith.cpp` are
@@ -63,41 +92,16 @@ this code, data or figures must cite this repository (see [`LICENSE`](LICENSE)).
 }
 ```
 
-## Contents
+## Data and figures
 
-- **Manuscripts / writeups**: conference and journal drafts (`Reinforcement_learning_enabled_turnkey_soliton_generation_in_microresonators.pdf`,
-  `Reinforcement_Learning_for_Soliton_Generation_in_Micro-Ring_Resonators_conf.pdf`,
-  `CLEO_2027.pdf`, supplementary material, `math_model.tex` and build artifacts).
-- **Control code**: C++ sources for the FPGA control loop and scan routines
-  (`rl_pid.cpp`, `rl_pid_stab_test_indefinite.cpp`, `relu_pid.cpp`, `lock_bandwith.cpp`,
-  `linear_optim_success.cpp`, `binary_search_scan.cpp`).
-- **Analysis scripts**: `aggregate_linear_scan_results.py`, `analyze_comb_lock_success.py`,
-  and Jupyter notebooks (`fpga_rl_plot.ipynb`, `fpga_rl_plot2.ipynb`) used to process episode
-  metrics and generate figures.
-- **Episode metrics / scan data**: CSV logs of RL episodes and scans under various conditions
-  (with/without PID, stability tests, disturbance tests, calibration scans), e.g.
-  `rl_episode_metrics*.csv`, `data_bw_*_with_scan_result.csv`, `calib_scan.csv`,
-  `silica_bistability.csv`, `silica_microcomb_bistability.csv`.
-- **`17 Aug/`**: a dated snapshot of raw scope/scan data (`.mat`/`.png`/`.csv`) and episode
-  metrics from that experiment session.
-- **Figures**: generated plots (PDF/PNG/SVG) covering bistability curves, hunt-to-hold success
-  rates and transition times, Pareto speed-vs-reliability tradeoffs, PSD/spectrum comparisons,
-  failure-mode timelines, and RL control-loop/architecture diagrams.
-
-## Layout
-
-Files are grouped by type; the `17 Aug` session data is kept as a subfolder inside each type folder.
-
-- `csv/`, `pdf/`, `svg/`, `png/`, `mat/`, `npz/`: data and figures by format
-- `code/`: C++ control code, Python scripts, Jupyter notebooks
-- `latex/`: `math_model.tex` and its build artifacts
-
-Note: scripts and notebooks in `code/` use relative paths from the old flat layout and
-need their paths updated before re-running.
+Data (CSV, MAT, NPZ) and figures (PDF, PNG, SVG) are excluded via `.gitignore` to keep the
+repository code-only. Earlier commits still contain some of these files in history. Typical
+workflow: run the C++ code on the Red Pitaya to produce episode-metric / scan CSVs, then use the
+scripts and notebooks in `code/` to regenerate the figures.
 
 ## Notes
 
-- Large video recordings (`.mov`/`.mp4`) and an unrelated personal document are excluded via
-  `.gitignore` and not part of this repository.
-- Figures are typically regenerated from the CSV episode metrics / scan data using the notebooks
-  and scripts listed above.
+- The scripts and notebooks in `code/` use relative paths from the old flat layout (data and
+  figures next to the code); update the paths to your local data location before re-running.
+- Large videos (`.mov`/`.mp4`), an unrelated personal document and LaTeX build artifacts are
+  also excluded via `.gitignore`.
