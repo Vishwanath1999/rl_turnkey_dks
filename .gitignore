@@ -29,3 +29,8 @@ latex/*.fls
 latex/*.log
 latex/*.out
 latex/*.synctex.gz
+
+# Only C++ sources are tracked
+*.ipynb
+*.py
+latex/

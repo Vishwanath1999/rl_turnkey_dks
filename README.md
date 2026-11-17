@@ -1,42 +1,22 @@
 # RL-Enabled Soliton Generation in Micro-Ring Resonators
 
-Experimental data, analysis scripts, figures, and manuscripts for reinforcement-learning-based
-control of soliton ("comb") generation and locking in micro-ring resonators, implemented with an
-FPGA-based hunt-to-hold control loop.
+Control code for reinforcement-learning-based generation and locking of solitons ("combs") in
+micro-ring resonators, implemented on an FPGA-based (Red Pitaya) hunt-to-hold control loop.
 
 ## Repository layout
 
-This repository contains **code only**. Experimental data and generated figures are not
-tracked (see [Data and figures](#data-and-figures)).
-
 ```
-.
-├── code/
-│   ├── rl_pid_stab_test_indefinite.cpp   # main algorithm (hunt + hold, runs indefinitely)
-│   ├── rl_pid.cpp, relu_pid.cpp          # other RL + PID variants
-│   ├── linear_optim_success.cpp          # scan-based baseline
-│   ├── binary_search_scan.cpp            # scan-based baseline
-│   ├── lock_bandwith.cpp                 # lock-bandwidth measurement
-│   ├── aggregate_linear_scan_results.py  # analysis: linear-scan aggregation
-│   ├── analyze_comb_lock_success.py      # analysis: comb lock success statistics
-│   ├── fpga_rl_plot.ipynb, fpga_rl_plot2.ipynb   # episode-metric plotting notebooks
-│   └── tutorial3_solutions.ipynb
-├── latex/
-│   └── math_model.tex                    # mathematical model write-up
-├── CITATION.cff
-├── LICENSE
-└── README.md
+code/
+├── rl_pid_stab_test_indefinite.cpp   # main algorithm (hunt + hold, runs indefinitely)
+├── rl_pid.cpp, relu_pid.cpp          # other RL + PID variants
+├── linear_optim_success.cpp          # scan-based baseline
+├── binary_search_scan.cpp            # scan-based baseline
+└── lock_bandwith.cpp                 # lock-bandwidth measurement
 ```
-
-| Group | Files | Purpose |
-|---|---|---|
-| Control code | `*.cpp` | FPGA (Red Pitaya) control loops and scan routines |
-| Analysis | `*.py`, `*.ipynb` | Process episode metrics and scans, generate figures |
-| Write-up | `latex/math_model.tex` | Model derivation |
 
 ## The main algorithm: `code/rl_pid_stab_test_indefinite.cpp`
 
-This repository holds the code to test and document the algorithm in
+This repository documents the algorithm in
 [`code/rl_pid_stab_test_indefinite.cpp`](code/rl_pid_stab_test_indefinite.cpp). It runs on a
 Red Pitaya (`rp.h` API) and loops indefinitely, alternating between a reinforcement-learning
 **hunt** phase that finds a soliton comb and a **hold** phase that keeps it locked. The other
@@ -147,19 +127,7 @@ this code, data or figures must cite this repository (see [`LICENSE`](LICENSE)).
 }
 ```
 
-## Data and figures
+## Data availability
 
-**Data availability:** the experimental data underlying this work is available from the
-author upon reasonable request.
-
-Data (CSV, MAT, NPZ) and figures (PDF, PNG, SVG) are excluded via `.gitignore` to keep the
-repository code-only. Earlier commits still contain some of these files in history. Typical
-workflow: run the C++ code on the Red Pitaya to produce episode-metric / scan CSVs, then use the
-scripts and notebooks in `code/` to regenerate the figures.
-
-## Notes
-
-- The scripts and notebooks in `code/` use relative paths from the old flat layout (data and
-  figures next to the code); update the paths to your local data location before re-running.
-- Large videos (`.mov`/`.mp4`), an unrelated personal document and LaTeX build artifacts are
-  also excluded via `.gitignore`.
+The experimental data underlying this work is available from the author upon reasonable
+request.
