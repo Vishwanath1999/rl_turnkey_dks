@@ -34,3 +34,7 @@ latex/*.synctex.gz
 *.ipynb
 *.py
 latex/
+
+# Keep README figure
+!docs/
+!docs/soliton_spectrum.png

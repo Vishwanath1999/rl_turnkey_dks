@@ -3,6 +3,11 @@
 Control code for reinforcement-learning-based generation and locking of solitons ("combs") in
 micro-ring resonators, implemented on an FPGA-based (Red Pitaya) hunt-to-hold control loop.
 
+<p align="center">
+  <img src="docs/soliton_spectrum.png" alt="Optical spectrum of a soliton microcomb" width="640">
+  <br><em>Optical spectrum of a soliton microcomb: the target state the controller hunts for and holds.</em>
+</p>
+
 ## Repository layout
 
 ```
