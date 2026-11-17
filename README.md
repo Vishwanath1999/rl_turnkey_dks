@@ -42,6 +42,47 @@ Red Pitaya (`rp.h` API) and loops indefinitely, alternating between a reinforcem
 **hunt** phase that finds a soliton comb and a **hold** phase that keeps it locked. The other
 C++ files are earlier variants or baselines (see below).
 
+**Algorithm flow**
+
+```mermaid
+flowchart TD
+    A([Start]) --> B["Calibration scan<br/>OUT1 +1 V to -1 V, record IN1 and IN2<br/>(Mode = -1)"]
+    B --> C["Set normalization ranges<br/>and RL search window"]
+    C --> D["RL hunt (Mode = 0)<br/>actor-critic steps OUT1 (max 5 mV / 2.5 ms)"]
+    D --> E{"Soft IN1 above<br/>POWER_WINDOW (0.90)?"}
+    E -- "no, steps below MAX_EPISODE_STEPS" --> D
+    E -- "no, MAX_EPISODE_STEPS reached" --> R
+    E -- yes --> F["Comb detected<br/>store IN1 as setpoint"]
+    F --> G{"pid_use?"}
+    G -- true --> H["Hold (Mode = 1)<br/>PID on IN1 adjusts OUT1"]
+    G -- false --> I["Hold (Mode = 1)<br/>OUT1 frozen (no-PID baseline)"]
+    H --> J{"IN1 below -0.5<br/>(comb collapsed)?"}
+    I --> J
+    J -- no --> G
+    J -- yes --> R["End episode"]
+    R --> K{"More than 2 consecutive<br/>failed or sub-second episodes?"}
+    K -- yes --> B
+    K -- no --> D
+    D -. "every step" .-> L[("Log to<br/>rl_episode_metrics_pid_test.csv")]
+```
+
+**RL agent (per hunt step)**
+
+```mermaid
+flowchart LR
+    S["State (5)<br/>norm IN2, dIN2, soft IN1,<br/>last action, lock mode"] --> F["16 random<br/>Fourier features"]
+    F --> P["Linear Gaussian policy<br/>(decaying sigma)"]
+    F --> V["Linear critic<br/>V(s)"]
+    P --> AC["Action: delta OUT1"]
+    AC --> ENV["Red Pitaya<br/>OUT1 to ring, IN1/IN2 back"]
+    ENV --> RW["Reward<br/>tanh(comb power) + transmission guidance<br/>+ downward-step bias"]
+    ENV --> S
+    RW --> U["GAE(lambda) update<br/>64-step rollouts, gamma 0.99, lambda 0.95"]
+    V --> U
+    U -. updates .-> P
+    U -. updates .-> V
+```
+
 **How it works**
 
 1. **Calibration scan.** OUT1 is swept from +1 V to -1 V while IN1 (comb power) and IN2
