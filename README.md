@@ -42,6 +42,18 @@ Red Pitaya (`rp.h` API) and loops indefinitely, alternating between a reinforcem
 **hunt** phase that finds a soliton comb and a **hold** phase that keeps it locked. The other
 C++ files are earlier variants or baselines (see below).
 
+**Overview**
+
+```mermaid
+flowchart LR
+    A["1. Calibrate<br/>scan voltage"] --> B["2. Hunt<br/>RL finds the comb"]
+    B --> C["3. Hold<br/>PID keeps it locked"]
+    C -- "comb lost" --> B
+```
+
+<details>
+<summary>Detailed diagrams (click to expand)</summary>
+
 **Algorithm flow**
 
 ```mermaid
@@ -82,6 +94,8 @@ flowchart LR
     U -. updates .-> P
     U -. updates .-> V
 ```
+
+</details>
 
 **How it works**
 
