@@ -7,3 +7,25 @@ DSV Shipping.docx
 *.mov
 *.mp4
 videos/
+
+# Excluded: data (code only in the repo)
+csv/
+pdf/
+png/
+svg/
+mat/
+npz/
+*.csv
+*.pdf
+*.png
+*.svg
+*.mat
+*.npz
+
+# LaTeX build artifacts
+latex/*.aux
+latex/*.fdb_latexmk
+latex/*.fls
+latex/*.log
+latex/*.out
+latex/*.synctex.gz
