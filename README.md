@@ -3,6 +3,9 @@
 Control code for reinforcement-learning-based generation and locking of solitons ("combs") in
 micro-ring resonators, implemented on an FPGA-based (Red Pitaya) hunt-to-hold control loop.
 
+**Paper:** [Reinforcement learning enabled turnkey soliton generation in a 4H-SiC microresonator](https://arxiv.org/abs/2611.39622)
+(arXiv:2611.39622)
+
 <p align="center">
   <img src="docs/soliton_spectrum.png" alt="Optical spectrum of a soliton microcomb" width="640">
   <br><em>Optical spectrum of a soliton microcomb: the target state the controller hunts for and holds.</em>
@@ -120,8 +123,24 @@ scan-based baselines and lock-bandwidth measurements.
 ## License and citation
 
 Released under the MIT License **with a citation requirement**: any work that uses or adapts
-this code, data or figures must cite this repository (see [`LICENSE`](LICENSE)). GitHub's
-"Cite this repository" button uses [`CITATION.cff`](CITATION.cff).
+this code, data or figures must cite this repository and the associated paper (see
+[`LICENSE`](LICENSE)). Citation metadata for both is in [`CITATION.cff`](CITATION.cff).
+
+Paper:
+
+```bibtex
+@misc{sankar2026reinforcementlearningenabledturnkey,
+  title         = {Reinforcement learning enabled turnkey soliton generation in a 4H-SiC microresonator},
+  author        = {Viswanathan Sankar and Alice Houard and Yongsheng Wang and Paolo Leonelli and Haiyan Ou and Arnaud Mussot and Matteo Conforti and Christophe Peucheret and Darko Zibar},
+  year          = {2026},
+  eprint        = {2611.39622},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.optics},
+  url           = {https://arxiv.org/abs/2611.39622}
+}
+```
+
+Repository:
 
 ```bibtex
 @misc{sankar2026rlturnkeydks,
