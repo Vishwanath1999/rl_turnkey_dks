@@ -1,24 +1,32 @@
 # Plot data for the paper figures
 
-One CSV (or a small set) per data plot. Everything needed to redraw the figures is in this folder; no raw lab files are required.
+One CSV (or a small set) per data plot. Everything needed to redraw the figures is in this folder, and no raw lab files are required.
 Experimental-setup drawings and block diagrams are not data plots and are not included.
 
-```bash
-python3 -m venv .venv && source .venv/bin/activate     # from the repository root
-pip install -r data/requirements.txt                   # numpy, pandas, scipy, matplotlib (pinned versions used for the committed plots)
-cd data
-python plot_figures.py --save                          # redraws every figure into data/plots/
-```
-```python
-import plot_figures as pf      # run from this folder
-pf.fig4()                      # or fig1, fig2b, fig3, figS_aimd, figS_failure
-```
-or `python plot_figures.py` (all figures) / `python plot_figures.py fig3 --save`.
-`plot_figures.py` contains the plotting code that produced the paper figures (same sizes, fonts, ticks, grids, shading, arrows, annotations). Only the data loading differs: it reads these CSVs.
-Pre-rendered PNG/PDF copies are in `plots/`.
-`make_data.py` rebuilds the CSVs from the raw recordings (only for the authors; it has absolute paths at the top).
+## Quick start
 
-Time/voltage units: scan voltages are in volts at the Red Pitaya output (the laser controller applies 70 V/V + 70 V offset, see `fig1b`).
+```bash
+python3 -m venv .venv && source .venv/bin/activate   # from the repository root
+pip install -r data/requirements.txt                 # pinned versions used for the committed plots
+cd data
+python plot_figures.py --save                        # redraw every figure into plots/
+python plot_figures.py fig3 --save                   # or a single figure: fig1, fig2b, fig3, fig4, figS_aimd, figS_failure
+```
+
+```python
+import plot_figures as pf   # run from this folder
+pf.fig4()
+```
+
+| File | Purpose |
+|---|---|
+| `plot_figures.py` | Plotting code of the paper figures (same sizes, fonts, ticks, grids, shading, arrows, annotations). Only the data loading differs: it reads the CSVs here. |
+| `plots/` | Pre-rendered PNG and PDF of every figure. |
+| `make_data.py` | Rebuilds the CSVs from the raw recordings (authors only; set `RL_RAW_DIR` and `RL_OSA_NPZ`). |
+
+Scan voltages are in volts at the Red Pitaya output; the laser controller applies 70 V/V plus a 70 V offset (see `fig1b`).
+
+## Files per figure
 
 | Figure | File | Columns (keys) |
 |---|---|---|
@@ -41,10 +49,11 @@ Time/voltage units: scan voltages are in volts at the Red Pitaya output (the las
 | **Supp.** failure modes | `figS_failure_a_linear_cat1.csv`, `..._b_linear_cat2.csv`, `..._c_rl_timeout.csv`, `..._d_aimd_cat2.csv` | `panel`, `time_s`, `phase`, `transmission_norm`, `scan_voltage_V` (+ `v_pd1_raw` in a, b; `v_pd1_norm` in c, d) |
 | | `figS_failure_outcomes.csv` | `method`, `group`, `global_trial`, `original_id`, `status` (`pass`, `fail_cat1_comb_not_found`, `fail_cat2_hold_lost`) |
 
+
 Panels (b.1–b.3) of Fig. 4 are windows of `fig4_time_series.csv` around the `role` rows of `fig4_hunt_transitions.csv`
 (from 0.5 s before `hunt_start_s` to 1 s after `transition_s`); panel (c) is `hunt_duration_s` against `trial_number`.
 
-## Things to know when reusing the data
+## Notes for reuse
 
 * **Success counting.** RL "success" in Fig. 3(a)/S-outcomes means the trial reached the hold phase at least once (98/100).
   Fig. 3(b) uses only trials that also held for >= 9.9 s (97 trials), so one trial that locked and was lost immediately is excluded there.

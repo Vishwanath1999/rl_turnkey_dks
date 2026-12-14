@@ -184,7 +184,7 @@ def fig1():
                 print("sech^2 fit failed:", e)
             axin.legend(fontsize=inset_legend_fs, loc="upper right", framealpha=0.9)
 
-        axin.set_ylim(np.percentile(y[sel], 0.5) - 6, y[sel].max() + (14 if big else 8))
+        axin.set_ylim(-85, y[sel].max() + (14 if big else 8))      # spectrum floor at -85 dBm
         axin.set_xlim(1350, 1750)
         axin.set_xticks([1400, 1500, 1600, 1700])
         axin.set_title(name, fontsize=inset_title_fs + (4 if big else 0), fontweight="bold", pad=10)
@@ -273,7 +273,7 @@ def fig2b():
     def add_spectrum_inset(bounds, spec, title):
         axin = ax1_twin.inset_axes(bounds, transform=ax1.transData, zorder=6)
         axin.plot(wl, spec, color='#1f3b73', lw=0.9)
-        axin.set_xlim(1350, 1750); axin.set_ylim(-92, 12)
+        axin.set_xlim(1350, 1750); axin.set_ylim(-85, 12)
         axin.set_xticks([1450, 1650]); axin.set_yticks([])
         axin.tick_params(axis='x', labelsize=FS - 2, length=5, width=1.6, pad=2)
         axin.set_facecolor('white')
