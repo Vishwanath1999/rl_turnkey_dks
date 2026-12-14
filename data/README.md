@@ -14,7 +14,7 @@ import plot_figures as pf      # run from this folder
 pf.fig4()                      # or fig1, fig2b, fig3, figS_aimd, figS_failure
 ```
 or `python plot_figures.py` (all figures) / `python plot_figures.py fig3 --save`.
-`plot_figures.py` is a compact re-drawing: same data, panel layout, colours and annotations, not pixel-identical styling.
+`plot_figures.py` contains the plotting code that produced the paper figures (same sizes, fonts, ticks, grids, shading, arrows, annotations). Only the data loading differs: it reads these CSVs.
 Pre-rendered PNG/PDF copies are in `plots/`.
 `make_data.py` rebuilds the CSVs from the raw recordings (only for the authors; it has absolute paths at the top).
 
