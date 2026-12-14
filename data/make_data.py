@@ -249,15 +249,15 @@ ok = data[data["Mode"] == 1]["Episode"].unique()
 df = data[data["Episode"].isin(ok)].sort_values(["Episode", "Step"]).reset_index(drop=True)
 df["dt"] = df["Time_Sec"].diff().fillna(0); med = df["dt"].median()
 df.loc[df["Episode"] != df["Episode"].shift(), "dt"] = med
-df["stitched_time_s"] = df["dt"].cumsum()
+df["time_s"] = df["dt"].cumsum()
 df["reward_smooth"] = savgol_filter(df["Soft_Reward"], window_length=51, polyorder=3)
-save(pd.DataFrame({"stitched_time_s": df["stitched_time_s"], "episode": df["Episode"], "step": df["Step"],
+save(pd.DataFrame({"time": df["time_s"], "episode": df["Episode"], "step": df["Step"],
                    "mode": df["Mode"], "scan_voltage_V": df["OUT1_Voltage"], "reward": df["Soft_Reward"],
                    "reward_smooth": df["reward_smooth"]}), "fig4_time_series.csv")
 mt = []
 for ep in ok:
     e = df[df["Episode"] == ep]
-    hs = e[e["Mode"] == 0]["stitched_time_s"].min(); ho = e[e["Mode"] == 1]["stitched_time_s"].min()
+    hs = e[e["Mode"] == 0]["time_s"].min(); ho = e[e["Mode"] == 1]["time_s"].min()
     mt.append(dict(episode=int(ep), hunt_start_s=hs, transition_s=ho, hunt_duration_s=ho - hs))
 mt = pd.DataFrame(mt); mt.insert(0, "trial_number", np.arange(len(mt)))
 rem = mt.iloc[1:]
@@ -323,9 +323,9 @@ def t_s(g, col="time_ms"):
 e1, e2 = ex["lin1"].reset_index(drop=True), ex["lin2"].reset_index(drop=True)
 phase_lin = {-1: "calibration", 0: "sweep", 1: "hold"}
 save(pd.DataFrame({"panel": "a_linear_comb_not_found", "time_s": t_s(e1), "phase": e1["state"].map(phase_lin),
-                   "transmission_norm": mm(e1["v_raw2"]), "scan_voltage_V": e1["piezo"]}), "figS_failure_a_linear_cat1.csv")
+                   "transmission_norm": mm(e1["v_raw2"]), "scan_voltage_V": e1["piezo"], "v_pd1_raw": e1["v_raw"]}), "figS_failure_a_linear_cat1.csv")
 save(pd.DataFrame({"panel": "b_linear_hold_lost", "time_s": t_s(e2), "phase": e2["state"].map(phase_lin),
-                   "transmission_norm": mm(e2["v_raw2"]), "scan_voltage_V": e2["piezo"]}), "figS_failure_b_linear_cat2.csv")
+                   "transmission_norm": mm(e2["v_raw2"]), "scan_voltage_V": e2["piezo"], "v_pd1_raw": e2["v_raw"]}), "figS_failure_b_linear_cat2.csv")
 r1 = ex["rl1"].reset_index(drop=True)
 rl0 = pd.read_csv(rl_files[0], comment="#")
 ref_rl = rl0.loc[rl0["Mode"] == 1, "Raw_IN1"].median(); base_rl = r1["Raw_IN1"].median()

@@ -34,11 +34,11 @@ Time/voltage units: scan voltages are in volts at the Red Pitaya output (the las
 | | `fig3b_summary.csv` | `key`,`value`: `n_trials`, `mean_s`, `std_s`, `median_s`, `lognormal_shape`, `lognormal_scale_s`, `lognormal_r2`, `histogram_bins` |
 | **Fig. 3(c)** hold time | `fig3c_mean_hold_time.csv` | `condition`, `mean_hold_time_s_plotted`, `mean_hold_time_s_from_episode_file`, `note` |
 | | `fig3c_hold_time_per_episode.csv` | `condition`, `source_file`, `episode`, `hold_time_s` |
-| **Fig. 4** disturbance recovery | `fig4_time_series.csv` | `stitched_time_s`, `episode`, `step`, `mode` (0 hunt, 1 hold), `scan_voltage_V`, `reward`, `reward_smooth` |
+| **Fig. 4** disturbance recovery | `fig4_time_series.csv` | `time`, `episode`, `step`, `mode` (0 hunt, 1 hold), `scan_voltage_V`, `reward`, `reward_smooth` |
 | | `fig4_hunt_transitions.csv` | `trial_number`, `episode`, `hunt_start_s`, `transition_s`, `hunt_duration_s`, `role` (`first_untrained`, `shortest_recapture`, `longest_recapture`) |
 | **Supp.** AIMD slope | `figS_aimd_slope_vs_trial.csv` | `global_trial`, `run`, `trial`, `slope_V_per_s`, `status` |
 | **Supp.** speed vs reliability | `figS_pareto_success_vs_time.csv` | Fig. 3(a) columns + `median_time_s`, `q1_time_s`, `q3_time_s` |
-| **Supp.** failure modes | `figS_failure_a_linear_cat1.csv`, `..._b_linear_cat2.csv`, `..._c_rl_timeout.csv`, `..._d_aimd_cat2.csv` | `panel`, `time_s`, `phase`, `transmission_norm`, `scan_voltage_V` (+ `v_pd1_norm` in c, d) |
+| **Supp.** failure modes | `figS_failure_a_linear_cat1.csv`, `..._b_linear_cat2.csv`, `..._c_rl_timeout.csv`, `..._d_aimd_cat2.csv` | `panel`, `time_s`, `phase`, `transmission_norm`, `scan_voltage_V` (+ `v_pd1_raw` in a, b; `v_pd1_norm` in c, d) |
 | | `figS_failure_outcomes.csv` | `method`, `group`, `global_trial`, `original_id`, `status` (`pass`, `fail_cat1_comb_not_found`, `fail_cat2_hold_lost`) |
 
 Panels (b.1–b.3) of Fig. 4 are windows of `fig4_time_series.csv` around the `role` rows of `fig4_hunt_transitions.csv`

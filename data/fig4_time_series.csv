@@ -1,4 +1,4 @@
-stitched_time_s,episode,step,mode,scan_voltage_V,reward,reward_smooth
+time,episode,step,mode,scan_voltage_V,reward,reward_smooth
 0.0027,1,0,0,-0.099989,-1.272659,-0.916920743
 0.0055,1,1,0,-0.104989,-0.709876,-0.927274848
 0.0082,1,2,0,-0.109989,-0.702012,-0.937402719
