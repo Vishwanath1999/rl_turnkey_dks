@@ -7,8 +7,8 @@ micro-ring resonators, implemented on an FPGA-based (Red Pitaya) hunt-to-hold co
 (arXiv:2611.39622)
 
 <p align="center">
-  <img src="docs/soliton_spectrum.png" alt="Optical spectrum of a soliton microcomb" width="640">
-  <br><em>Optical spectrum of a soliton microcomb: the target state the controller hunts for and holds.</em>
+  <a href="data/plots/fig1.pdf"><img src="data/plots/fig1.png" alt="Calibration scan and optical spectra (CW, modulation instability, soliton)" width="720"></a>
+  <br><em>Calibration scan with the optical spectra of the CW, modulation-instability and soliton states: the target the controller hunts for and holds (<a href="data/plots/fig1.pdf">PDF</a>).</em>
 </p>
 
 ## Repository layout
