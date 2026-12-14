@@ -38,3 +38,21 @@ latex/
 # Keep README figure
 !docs/
 !docs/soliton_spectrum.png
+
+# Plot data for the paper figures (one CSV per plot) and the script that rebuilds them
+!data/
+!data/*.csv
+!data/*.py
+!data/*.md
+
+# Local virtual environment
+.venv/
+
+# Rendered plot images for the data CSVs
+!data/plots/
+!data/plots/*.png
+!data/plots/*.pdf
+
+# Demo video (compressed version only)
+!videos/
+!videos/compressed.mp4
