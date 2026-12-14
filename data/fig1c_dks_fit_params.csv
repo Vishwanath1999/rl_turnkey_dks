@@ -1,0 +1,7 @@
+key,value
+sech2_peak_dBm,-27.3146851
+sech2_center_nm,1552.38809
+sech2_width_nm,32.186396
+r_squared_comb_teeth,0.991548631
+filter_band_lo_nm,1650
+filter_band_hi_nm,1700

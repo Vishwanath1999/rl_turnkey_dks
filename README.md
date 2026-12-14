@@ -20,6 +20,8 @@ code/
 ├── linear_optim_success.cpp          # scan-based baseline
 ├── binary_search_scan.cpp            # scan-based baseline
 └── lock_bandwith.cpp                 # lock-bandwidth measurement
+data/                                 # CSV data behind each paper figure + plot_figures.py (see data/README.md)
+videos/compressed.mp4                 # demonstration video
 ```
 
 ## The main algorithm: `code/rl_pid_stab_test_indefinite.cpp`

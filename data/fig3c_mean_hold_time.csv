@@ -1,0 +1,3 @@
+condition,mean_hold_time_s_plotted,mean_hold_time_s_from_episode_file,note
+Without PID,9.4,9.35930556,computed from the per-episode file (9.4 s)
+With PID,1448,92.5893519,"1448 s is typed into the plotting notebook; it is NOT reproduced by rl_episode_stab_test_new.csv (92.6 s, capped at 100 s) nor by any other recording checked. Confirm its source before citing."

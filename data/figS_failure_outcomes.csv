@@ -1,0 +1,351 @@
+method,group,global_trial,original_id,status
+Fixed slope,Slope 1,1,1,fail_cat2_hold_lost
+Fixed slope,Slope 1,2,2,fail_cat1_comb_not_found
+Fixed slope,Slope 1,3,3,pass
+Fixed slope,Slope 1,4,4,fail_cat1_comb_not_found
+Fixed slope,Slope 1,5,5,fail_cat2_hold_lost
+Fixed slope,Slope 1,6,6,fail_cat1_comb_not_found
+Fixed slope,Slope 1,7,7,fail_cat2_hold_lost
+Fixed slope,Slope 1,8,8,fail_cat2_hold_lost
+Fixed slope,Slope 1,9,9,fail_cat2_hold_lost
+Fixed slope,Slope 1,10,10,fail_cat2_hold_lost
+Fixed slope,Slope 1,11,11,pass
+Fixed slope,Slope 1,12,12,pass
+Fixed slope,Slope 1,13,13,pass
+Fixed slope,Slope 1,14,14,fail_cat1_comb_not_found
+Fixed slope,Slope 1,15,15,fail_cat1_comb_not_found
+Fixed slope,Slope 1,16,16,pass
+Fixed slope,Slope 1,17,17,pass
+Fixed slope,Slope 1,18,18,fail_cat2_hold_lost
+Fixed slope,Slope 1,19,19,fail_cat1_comb_not_found
+Fixed slope,Slope 1,20,20,fail_cat1_comb_not_found
+Fixed slope,Slope 1,21,21,fail_cat2_hold_lost
+Fixed slope,Slope 1,22,22,fail_cat2_hold_lost
+Fixed slope,Slope 1,23,23,pass
+Fixed slope,Slope 1,24,24,pass
+Fixed slope,Slope 1,25,25,pass
+Fixed slope,Slope 1,26,26,pass
+Fixed slope,Slope 1,27,27,fail_cat1_comb_not_found
+Fixed slope,Slope 1,28,28,pass
+Fixed slope,Slope 1,29,29,pass
+Fixed slope,Slope 1,30,30,pass
+Fixed slope,Slope 1,31,31,fail_cat2_hold_lost
+Fixed slope,Slope 1,32,32,fail_cat1_comb_not_found
+Fixed slope,Slope 1,33,33,pass
+Fixed slope,Slope 1,34,34,pass
+Fixed slope,Slope 1,35,35,fail_cat1_comb_not_found
+Fixed slope,Slope 1,36,36,pass
+Fixed slope,Slope 1,37,37,pass
+Fixed slope,Slope 1,38,38,pass
+Fixed slope,Slope 1,39,39,pass
+Fixed slope,Slope 1,40,40,pass
+Fixed slope,Slope 1,41,41,fail_cat2_hold_lost
+Fixed slope,Slope 1,42,42,fail_cat2_hold_lost
+Fixed slope,Slope 1,43,43,fail_cat1_comb_not_found
+Fixed slope,Slope 1,44,44,fail_cat1_comb_not_found
+Fixed slope,Slope 1,45,45,pass
+Fixed slope,Slope 1,46,46,fail_cat2_hold_lost
+Fixed slope,Slope 1,47,47,fail_cat2_hold_lost
+Fixed slope,Slope 1,48,48,fail_cat1_comb_not_found
+Fixed slope,Slope 1,49,49,fail_cat1_comb_not_found
+Fixed slope,Slope 1,50,50,fail_cat1_comb_not_found
+Fixed slope,Slope 2,51,1,pass
+Fixed slope,Slope 2,52,2,pass
+Fixed slope,Slope 2,53,3,pass
+Fixed slope,Slope 2,54,4,pass
+Fixed slope,Slope 2,55,5,pass
+Fixed slope,Slope 2,56,6,pass
+Fixed slope,Slope 2,57,7,pass
+Fixed slope,Slope 2,58,8,pass
+Fixed slope,Slope 2,59,9,pass
+Fixed slope,Slope 2,60,10,pass
+Fixed slope,Slope 2,61,11,pass
+Fixed slope,Slope 2,62,12,pass
+Fixed slope,Slope 2,63,13,pass
+Fixed slope,Slope 2,64,14,pass
+Fixed slope,Slope 2,65,15,fail_cat1_comb_not_found
+Fixed slope,Slope 2,66,16,pass
+Fixed slope,Slope 2,67,17,fail_cat2_hold_lost
+Fixed slope,Slope 2,68,18,pass
+Fixed slope,Slope 2,69,19,fail_cat1_comb_not_found
+Fixed slope,Slope 2,70,20,pass
+Fixed slope,Slope 2,71,21,pass
+Fixed slope,Slope 2,72,22,fail_cat2_hold_lost
+Fixed slope,Slope 2,73,23,pass
+Fixed slope,Slope 2,74,24,pass
+Fixed slope,Slope 2,75,25,fail_cat1_comb_not_found
+Fixed slope,Slope 2,76,26,pass
+Fixed slope,Slope 2,77,27,fail_cat1_comb_not_found
+Fixed slope,Slope 2,78,28,pass
+Fixed slope,Slope 2,79,29,pass
+Fixed slope,Slope 2,80,30,pass
+Fixed slope,Slope 2,81,31,pass
+Fixed slope,Slope 2,82,32,pass
+Fixed slope,Slope 2,83,33,pass
+Fixed slope,Slope 2,84,34,pass
+Fixed slope,Slope 2,85,35,pass
+Fixed slope,Slope 2,86,36,pass
+Fixed slope,Slope 2,87,37,fail_cat2_hold_lost
+Fixed slope,Slope 2,88,38,pass
+Fixed slope,Slope 2,89,39,pass
+Fixed slope,Slope 2,90,40,pass
+Fixed slope,Slope 2,91,41,pass
+Fixed slope,Slope 2,92,42,pass
+Fixed slope,Slope 2,93,43,fail_cat2_hold_lost
+Fixed slope,Slope 2,94,44,pass
+Fixed slope,Slope 2,95,45,pass
+Fixed slope,Slope 2,96,46,fail_cat2_hold_lost
+Fixed slope,Slope 2,97,47,pass
+Fixed slope,Slope 2,98,48,fail_cat1_comb_not_found
+Fixed slope,Slope 2,99,49,fail_cat2_hold_lost
+Fixed slope,Slope 2,100,50,pass
+Fixed slope,Slope 3,101,1,pass
+Fixed slope,Slope 3,102,2,pass
+Fixed slope,Slope 3,103,3,pass
+Fixed slope,Slope 3,104,4,pass
+Fixed slope,Slope 3,105,5,fail_cat2_hold_lost
+Fixed slope,Slope 3,106,6,pass
+Fixed slope,Slope 3,107,7,fail_cat2_hold_lost
+Fixed slope,Slope 3,108,8,pass
+Fixed slope,Slope 3,109,9,fail_cat2_hold_lost
+Fixed slope,Slope 3,110,10,pass
+Fixed slope,Slope 3,111,11,pass
+Fixed slope,Slope 3,112,12,fail_cat2_hold_lost
+Fixed slope,Slope 3,113,13,pass
+Fixed slope,Slope 3,114,14,pass
+Fixed slope,Slope 3,115,15,pass
+Fixed slope,Slope 3,116,16,pass
+Fixed slope,Slope 3,117,17,fail_cat2_hold_lost
+Fixed slope,Slope 3,118,18,pass
+Fixed slope,Slope 3,119,19,fail_cat2_hold_lost
+Fixed slope,Slope 3,120,20,pass
+Fixed slope,Slope 3,121,21,pass
+Fixed slope,Slope 3,122,22,fail_cat1_comb_not_found
+Fixed slope,Slope 3,123,23,fail_cat2_hold_lost
+Fixed slope,Slope 3,124,24,fail_cat2_hold_lost
+Fixed slope,Slope 3,125,25,pass
+Fixed slope,Slope 3,126,26,pass
+Fixed slope,Slope 3,127,27,pass
+Fixed slope,Slope 3,128,28,fail_cat2_hold_lost
+Fixed slope,Slope 3,129,29,fail_cat1_comb_not_found
+Fixed slope,Slope 3,130,30,pass
+Fixed slope,Slope 3,131,31,pass
+Fixed slope,Slope 3,132,32,pass
+Fixed slope,Slope 3,133,33,fail_cat2_hold_lost
+Fixed slope,Slope 3,134,34,pass
+Fixed slope,Slope 3,135,35,pass
+Fixed slope,Slope 3,136,36,pass
+Fixed slope,Slope 3,137,37,pass
+Fixed slope,Slope 3,138,38,fail_cat2_hold_lost
+Fixed slope,Slope 3,139,39,fail_cat2_hold_lost
+Fixed slope,Slope 3,140,40,fail_cat2_hold_lost
+Fixed slope,Slope 3,141,41,pass
+Fixed slope,Slope 3,142,42,pass
+Fixed slope,Slope 3,143,43,fail_cat2_hold_lost
+Fixed slope,Slope 3,144,44,pass
+Fixed slope,Slope 3,145,45,pass
+Fixed slope,Slope 3,146,46,pass
+Fixed slope,Slope 3,147,47,fail_cat2_hold_lost
+Fixed slope,Slope 3,148,48,pass
+Fixed slope,Slope 3,149,49,pass
+Fixed slope,Slope 3,150,50,pass
+AIMD,Run 1,1,1,pass
+AIMD,Run 1,2,2,pass
+AIMD,Run 1,3,3,pass
+AIMD,Run 1,4,4,fail_cat1_comb_not_found
+AIMD,Run 1,5,5,pass
+AIMD,Run 1,6,6,pass
+AIMD,Run 1,7,7,fail_cat1_comb_not_found
+AIMD,Run 1,8,8,pass
+AIMD,Run 1,9,9,pass
+AIMD,Run 1,10,10,pass
+AIMD,Run 1,11,11,fail_cat1_comb_not_found
+AIMD,Run 1,12,12,pass
+AIMD,Run 1,13,13,pass
+AIMD,Run 1,14,14,pass
+AIMD,Run 1,15,15,pass
+AIMD,Run 1,16,16,fail_cat1_comb_not_found
+AIMD,Run 1,17,17,pass
+AIMD,Run 1,18,18,pass
+AIMD,Run 1,19,19,pass
+AIMD,Run 1,20,20,pass
+AIMD,Run 1,21,21,pass
+AIMD,Run 1,22,22,pass
+AIMD,Run 1,23,23,pass
+AIMD,Run 1,24,24,pass
+AIMD,Run 1,25,25,pass
+AIMD,Run 1,26,26,pass
+AIMD,Run 1,27,27,pass
+AIMD,Run 1,28,28,fail_cat1_comb_not_found
+AIMD,Run 1,29,29,pass
+AIMD,Run 1,30,30,pass
+AIMD,Run 1,31,31,fail_cat2_hold_lost
+AIMD,Run 1,32,32,pass
+AIMD,Run 1,33,33,pass
+AIMD,Run 1,34,34,fail_cat2_hold_lost
+AIMD,Run 1,35,35,pass
+AIMD,Run 1,36,36,fail_cat1_comb_not_found
+AIMD,Run 1,37,37,pass
+AIMD,Run 1,38,38,pass
+AIMD,Run 1,39,39,fail_cat2_hold_lost
+AIMD,Run 1,40,40,pass
+AIMD,Run 1,41,41,pass
+AIMD,Run 1,42,42,fail_cat2_hold_lost
+AIMD,Run 1,43,43,pass
+AIMD,Run 1,44,44,pass
+AIMD,Run 1,45,45,pass
+AIMD,Run 1,46,46,pass
+AIMD,Run 1,47,47,pass
+AIMD,Run 1,48,48,fail_cat2_hold_lost
+AIMD,Run 1,49,49,pass
+AIMD,Run 1,50,50,pass
+AIMD,Run 2,51,1,pass
+AIMD,Run 2,52,2,pass
+AIMD,Run 2,53,3,pass
+AIMD,Run 2,54,4,fail_cat1_comb_not_found
+AIMD,Run 2,55,5,pass
+AIMD,Run 2,56,6,pass
+AIMD,Run 2,57,7,pass
+AIMD,Run 2,58,8,pass
+AIMD,Run 2,59,9,pass
+AIMD,Run 2,60,10,pass
+AIMD,Run 2,61,11,fail_cat1_comb_not_found
+AIMD,Run 2,62,12,pass
+AIMD,Run 2,63,13,pass
+AIMD,Run 2,64,14,pass
+AIMD,Run 2,65,15,pass
+AIMD,Run 2,66,16,fail_cat1_comb_not_found
+AIMD,Run 2,67,17,pass
+AIMD,Run 2,68,18,pass
+AIMD,Run 2,69,19,pass
+AIMD,Run 2,70,20,pass
+AIMD,Run 2,71,21,fail_cat1_comb_not_found
+AIMD,Run 2,72,22,pass
+AIMD,Run 2,73,23,pass
+AIMD,Run 2,74,24,pass
+AIMD,Run 2,75,25,pass
+AIMD,Run 2,76,26,pass
+AIMD,Run 2,77,27,pass
+AIMD,Run 2,78,28,pass
+AIMD,Run 2,79,29,pass
+AIMD,Run 2,80,30,pass
+AIMD,Run 2,81,31,pass
+AIMD,Run 2,82,32,pass
+AIMD,Run 2,83,33,fail_cat1_comb_not_found
+AIMD,Run 2,84,34,pass
+AIMD,Run 2,85,35,pass
+AIMD,Run 2,86,36,fail_cat1_comb_not_found
+AIMD,Run 2,87,37,fail_cat1_comb_not_found
+AIMD,Run 2,88,38,pass
+AIMD,Run 2,89,39,pass
+AIMD,Run 2,90,40,pass
+AIMD,Run 2,91,41,pass
+AIMD,Run 2,92,42,pass
+AIMD,Run 2,93,43,pass
+AIMD,Run 2,94,44,pass
+AIMD,Run 2,95,45,pass
+AIMD,Run 2,96,46,pass
+AIMD,Run 2,97,47,pass
+AIMD,Run 2,98,48,pass
+AIMD,Run 2,99,49,pass
+AIMD,Run 2,100,50,pass
+RL,Run 1,1,1,pass
+RL,Run 1,2,2,pass
+RL,Run 1,3,3,pass
+RL,Run 1,4,4,pass
+RL,Run 1,5,5,pass
+RL,Run 1,6,6,pass
+RL,Run 1,7,7,pass
+RL,Run 1,8,8,pass
+RL,Run 1,9,9,pass
+RL,Run 1,10,10,pass
+RL,Run 1,11,11,pass
+RL,Run 1,12,12,pass
+RL,Run 1,13,13,pass
+RL,Run 1,14,14,pass
+RL,Run 1,15,15,pass
+RL,Run 1,16,16,pass
+RL,Run 1,17,17,pass
+RL,Run 1,18,18,pass
+RL,Run 1,19,19,pass
+RL,Run 1,20,20,pass
+RL,Run 1,21,21,pass
+RL,Run 1,22,22,pass
+RL,Run 1,23,23,pass
+RL,Run 1,24,24,pass
+RL,Run 1,25,25,pass
+RL,Run 1,26,26,pass
+RL,Run 1,27,27,pass
+RL,Run 1,28,28,pass
+RL,Run 1,29,29,pass
+RL,Run 1,30,30,pass
+RL,Run 1,31,31,fail_cat1_comb_not_found
+RL,Run 1,32,32,pass
+RL,Run 1,33,33,pass
+RL,Run 1,34,34,pass
+RL,Run 1,35,35,pass
+RL,Run 1,36,36,pass
+RL,Run 1,37,37,pass
+RL,Run 1,38,38,pass
+RL,Run 1,39,39,pass
+RL,Run 1,40,40,pass
+RL,Run 1,41,41,pass
+RL,Run 1,42,42,pass
+RL,Run 1,43,43,pass
+RL,Run 1,44,44,pass
+RL,Run 1,45,45,pass
+RL,Run 1,46,46,pass
+RL,Run 1,47,47,pass
+RL,Run 1,48,48,fail_cat1_comb_not_found
+RL,Run 1,49,49,pass
+RL,Run 1,50,50,pass
+RL,Run 2,51,1,pass
+RL,Run 2,52,2,pass
+RL,Run 2,53,3,pass
+RL,Run 2,54,4,pass
+RL,Run 2,55,5,pass
+RL,Run 2,56,6,pass
+RL,Run 2,57,7,pass
+RL,Run 2,58,8,pass
+RL,Run 2,59,9,pass
+RL,Run 2,60,10,pass
+RL,Run 2,61,11,pass
+RL,Run 2,62,12,pass
+RL,Run 2,63,13,pass
+RL,Run 2,64,14,pass
+RL,Run 2,65,15,pass
+RL,Run 2,66,16,pass
+RL,Run 2,67,17,pass
+RL,Run 2,68,18,pass
+RL,Run 2,69,19,pass
+RL,Run 2,70,20,pass
+RL,Run 2,71,21,pass
+RL,Run 2,72,22,pass
+RL,Run 2,73,23,pass
+RL,Run 2,74,24,pass
+RL,Run 2,75,25,pass
+RL,Run 2,76,26,pass
+RL,Run 2,77,27,pass
+RL,Run 2,78,28,pass
+RL,Run 2,79,29,pass
+RL,Run 2,80,30,pass
+RL,Run 2,81,31,pass
+RL,Run 2,82,32,pass
+RL,Run 2,83,33,pass
+RL,Run 2,84,34,pass
+RL,Run 2,85,35,pass
+RL,Run 2,86,36,pass
+RL,Run 2,87,37,pass
+RL,Run 2,88,38,pass
+RL,Run 2,89,39,pass
+RL,Run 2,90,40,pass
+RL,Run 2,91,41,pass
+RL,Run 2,92,42,pass
+RL,Run 2,93,43,pass
+RL,Run 2,94,44,pass
+RL,Run 2,95,45,pass
+RL,Run 2,96,46,pass
+RL,Run 2,97,47,pass
+RL,Run 2,98,48,pass
+RL,Run 2,99,49,pass
+RL,Run 2,100,50,pass

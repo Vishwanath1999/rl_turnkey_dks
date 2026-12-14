@@ -1,0 +1,9 @@
+key,value
+n_trials,97
+mean_s,1.32474227
+std_s,0.494718128
+median_s,1.1875
+lognormal_shape,0.372839515
+lognormal_scale_s,1.23707103
+lognormal_r2,0.801321345
+histogram_bins,12

@@ -1,0 +1,6 @@
+method,slope_V_per_s,passes,total,success_rate_pct,wilson_lower_pct,wilson_upper_pct
+Fixed slope 1,-2,21,50,42,29.3747972,55.7668033
+Fixed slope 2,-0.4,39,50,78,64.7581843,87.2462138
+Fixed slope 3,-0.2,33,50,66,52.1535685,77.5632304
+AIMD scan,,82,100,82,73.332464,88.2998683
+RL control,,98,100,98,92.9986837,99.4498148
