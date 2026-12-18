@@ -77,9 +77,9 @@ float prev_norm_in2 = 0.0f;
 
 float actor_weights[RFF_DIM + 1] = {0.0f};
 float critic_weights[RFF_DIM + 1] = {0.0f};
-float sigma = 0.05f;
-const float SIGMA_DECAY = 0.9995f;
-const float MIN_SIGMA = 0.005f;
+float sigma = 0.005f;
+const float SIGMA_DECAY = 0.995f;
+const float MIN_SIGMA = 0.001f;
 
 float buf_states[ROLLOUT_STEPS][RFF_DIM];
 float buf_actions[ROLLOUT_STEPS];
