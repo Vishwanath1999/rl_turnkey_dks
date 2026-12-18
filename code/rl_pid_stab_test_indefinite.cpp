@@ -34,7 +34,7 @@ bool pid_use = true; // <-- SET TO TRUE FOR PID HOLD, FALSE FOR FLUCTUATION MEAS
 
 // PID Constants for Hold Phase
 #define PID_KP -0.06f
-#define PID_KI 0.00f
+#define PID_KI -0.005f
 #define PID_KD 0.00f
 #define INTEGRAL_LIMIT 0.5f
 
